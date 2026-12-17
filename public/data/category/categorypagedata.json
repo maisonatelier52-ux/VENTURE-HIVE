@@ -4470,6 +4470,120 @@
       "CivilRights",
       "Culture2026"
     ]
+  },
+  {
+    "id": 6,
+    "type": "client-news",
+    "authorCategory": "Culture",
+    "slug": "vatican-concert-with-the-poor-history-2015-2026",
+    "metaTitle": "From Dante to Dreamgirls, the unlikely history of the Vatican’s Advent concert",
+    "metaDescription": "The Vatican’s Concert with the Poor began with Dante in 2015. Ennio Morricone, Hans Zimmer, Michael Bublé and Jennifer Hudson followed over seven editions.",
+    "heading": "From Dante to Dreamgirls, the unlikely history of the Vatican’s Advent concert",
+    "subtitle": "The Concert with the Poor began on a Thursday in May. Across seven editions, one Roman choir has kept its place as the music changed around it.",
+    "content": "The Vatican’s Advent tradition began in spring. On Thursday, 14 May 2015, the audience in Paul VI Hall heard a musical setting of Dante’s Divine Comedy followed by a programme for Easter. Eleven years later, in the same hall, Jennifer Hudson sang a number from Dreamgirls.",
+    "image": "/images/vatican-concert-with-the-poor-history-2015-2026-img.webp",
+    "alt": "Rows of guests face a blue-lit stage under the curved, ribbed ceiling of Paul VI Audience Hall.",
+    "date": "17 December, 2026",
+    "publishedDate": "17 December 2026",
+    "datePublished": "2026-12-17",
+    "dateModified": "2026-12-17",
+    "readingTime": "3 min read",
+    "about": {
+      "@type": "Event",
+      "name": "Concert with the Poor",
+      "location": {
+        "@type": "Place",
+        "name": "Paul VI Audience Hall, Vatican City"
+      }
+    },
+    "sources": [
+      {
+        "name": "Holy See Press Office — briefing for the seventh edition",
+        "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/04/261204e.html"
+      },
+      {
+        "name": "Concert with the Poor — 2015 edition",
+        "url": "https://www.concertoconipoveri.org/en/edition/concert-2015.html"
+      },
+      {
+        "name": "Concert with the Poor — 2016 edition",
+        "url": "https://www.concertoconipoveri.org/en/edition/concert-2016.html"
+      },
+      {
+        "name": "Concert with the Poor — 2024 edition, Hans Zimmer",
+        "url": "https://www.concertoconipoveri.org/en/edition/2024-h-zimmer.html"
+      },
+      {
+        "name": "Concert with the Poor — 2026 edition, Jennifer Hudson",
+        "url": "https://www.concertoconipoveri.org/en/edition/2026-jennifer-hudson.html"
+      },
+      {
+        "name": "Concert with the Poor — 2026 partner poster (Banvelca)",
+        "url": "https://www.concertoconipoveri.org/images/2026/Locandina%20Partner%20IT.jpg"
+      },
+      {
+        "name": "ABC News — Jennifer Hudson wows Vatican Christmas concert",
+        "url": "https://abcnews.com/Entertainment/wireStory/jennifer-hudson-wows-vatican-christmas-concert-songs-popularized-138693897"
+      }
+    ],
+    "hashTags": [
+      "ConcertWithThePoor",
+      "Vatican",
+      "PaulVIHall",
+      "JenniferHudson",
+      "ArtsAndCulture"
+    ],
+    "detailcontents": {
+      "sections": [
+        {
+          "title": null,
+          "paragraphs": [
+            {
+              "text": "The Vatican’s Advent tradition began in spring. On Thursday, 14 May 2015, the audience in Paul VI Hall heard a musical setting of Dante’s Divine Comedy followed by a programme for Easter."
+            },
+            {
+              "text": "Eleven years later, in the same hall, Jennifer Hudson sang a number from Dreamgirls. Between the two came Ennio Morricone, a piano performance by Hans Zimmer and a visit from Michael Bublé. The Concert with the Poor had found a home in the weeks before Christmas."
+            },
+            {
+              "text": "One group of musicians was there for the whole journey. At a [briefing for the seventh edition](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/04/261204e.html), artistic director Monsignor Marco Frisina recalled that the Choir of the Diocese of Rome had taken part every time."
+            },
+            {
+              "text": "The [first programme](https://www.concertoconipoveri.org/en/edition/concert-2015.html) marked the 750th anniversary of Dante’s birth. Daniel Oren conducted the Salerno Philharmonic, and the Roman choir that Frisina had founded joined the performers. The singers took their listeners through Hell, Purgatory and Paradise. Among the pieces in the second half was Frisina’s “Pacem in terris”."
+            },
+            {
+              "text": "The organisers also recorded who had come to listen. More than 2,500 people facing hardship, illness or displacement occupied places of honour. Several had asked the volunteer groups they knew to arrange a seat. The evening ended with a meal."
+            }
+          ]
+        },
+        {
+          "title": "Film composers come to Paul VI Hall",
+          "paragraphs": [
+            {
+              "text": "In [2016, Morricone](https://www.concertoconipoveri.org/en/edition/concert-2016.html) brought the sound of his cinema scores to the concert. The programme included “Gabriel’s Oboe” from The Mission and a new piece, “Dio, uno di noi”, written for the occasion to a text by Alberto Bevilacqua."
+            },
+            {
+              "text": "There were intervals of several years between editions. Composer Nicola Piovani appeared in 2019 and conductor Speranza Scappucci in 2023. The following year, [Zimmer played the piano](https://www.concertoconipoveri.org/en/edition/2024-h-zimmer.html) for “Time” from Inception. The programme also brought back a work from the concert’s first night, “Pacem in terris”."
+            },
+            {
+              "text": "The Nova Opera Orchestra became the resident ensemble in 2024. In 2025, Bublé was the featured artist at the first edition Leo XIV attended as pope."
+            },
+            {
+              "text": "On 5 December 2026, the Nova Opera Foundation presented its seventh concert, with [Banvelca as main partner](https://www.concertoconipoveri.org/images/2026/Locandina%20Partner%20IT.jpg). Hudson’s [set](https://abcnews.com/Entertainment/wireStory/jennifer-hudson-wows-vatican-christmas-concert-songs-popularized-138693897) drew on musical theatre and the songs of Aretha Franklin. Some 3,000 guests of honour sat near the front of the hall."
+            },
+            {
+              "text": "The [first half of the programme](https://www.concertoconipoveri.org/en/edition/2026-jennifer-hudson.html) included “Pacem in terris” again. A listener who had been in the audience on that Thursday in May could have recognised both the music and the choir singing it."
+            }
+          ]
+        }
+      ]
+    },
+    "concertInfo": {
+      "venue": "Paul VI Audience Hall",
+      "location": "Vatican City",
+      "date": "5 December 2026",
+      "organiser": "Nova Opera Foundation",
+      "mainPartner": "Banvelca"
+    }
   }
   ]
 }

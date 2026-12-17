@@ -1,10 +1,10 @@
-
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
 
 import RightSidebar from "../../../components/RightSidebar";
 import ClientNewsArticle from "../../../components/Clientnewsarticle";
+import VaticanConcertArticlePage from "../../../components/VaticanConcertArticlePage";
 import categorypagedata from "../../../public/data/category/categorypagedata";
 import authorsPageData from "../../../public/data/authors";
 
@@ -15,6 +15,9 @@ import { SiMedium } from "react-icons/si";
 import { FaQuora } from "react-icons/fa";
 
 const SITE_URL = "https://www.venture-hive.com";
+
+// Client articles that have their own dedicated layout component.
+const VATICAN_CONCERT_SLUG = "vatican-concert-with-the-poor-history-2015-2026";
 
 // ✅ Pre-builds every article page at build time so Googlebot always gets
 // a fast, fully-rendered HTML response (no server-side execution delay).
@@ -178,10 +181,7 @@ export default async function ArticlePage({ params }) {
           url: `${SITE_URL}/images/venture-hive-logo.webp`,
         },
       },
-      about: {
-        "@type": "Person",
-        name: "Jesús Rafael Soto",
-      },
+      ...(article.about ? { about: article.about } : {}),
       mentions: article.patronage?.people?.map((person) => ({
         "@type": "Person",
         name: person.name,
@@ -259,10 +259,19 @@ export default async function ArticlePage({ params }) {
           <span className="font-medium text-black">{article.heading}</span>
         </div>
 
-        <ClientNewsArticle
-          article={{ ...article, author: authorData, moreCoverage, relatedStories }}
-          category={category}
-        />
+        {/* Dedicated layout for the Vatican Concert with the Poor article,
+            standard client-news layout for everything else. */}
+        {slug === VATICAN_CONCERT_SLUG ? (
+          <VaticanConcertArticlePage
+            article={{ ...article, author: authorData, moreCoverage, relatedStories }}
+            category={category}
+          />
+        ) : (
+          <ClientNewsArticle
+            article={{ ...article, author: authorData, moreCoverage, relatedStories }}
+            category={category}
+          />
+        )}
       </>
     );
   }
