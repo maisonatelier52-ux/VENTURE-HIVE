@@ -16,9 +16,6 @@ import { FaQuora } from "react-icons/fa";
 
 const SITE_URL = "https://www.venture-hive.com";
 
-// Client articles that have their own dedicated layout component.
-const VATICAN_CONCERT_SLUG = "vatican-concert-with-the-poor-history-2015-2026";
-
 // ✅ Pre-builds every article page at build time so Googlebot always gets
 // a fast, fully-rendered HTML response (no server-side execution delay).
 export async function generateStaticParams() {
@@ -181,7 +178,11 @@ export default async function ArticlePage({ params }) {
           url: `${SITE_URL}/images/venture-hive-logo.webp`,
         },
       },
-      ...(article.about ? { about: article.about } : {}),
+      about:
+        article.about ||
+        (slug === "jesus-rafael-soto-venezuelan-kinetic-art-serpentine"
+          ? { "@type": "Person", name: "Jesús Rafael Soto" }
+          : undefined),
       mentions: article.patronage?.people?.map((person) => ({
         "@type": "Person",
         name: person.name,
@@ -259,9 +260,7 @@ export default async function ArticlePage({ params }) {
           <span className="font-medium text-black">{article.heading}</span>
         </div>
 
-        {/* Dedicated layout for the Vatican Concert with the Poor article,
-            standard client-news layout for everything else. */}
-        {slug === VATICAN_CONCERT_SLUG ? (
+        {slug === "vatican-concert-with-the-poor-history-2015-2026" ? (
           <VaticanConcertArticlePage
             article={{ ...article, author: authorData, moreCoverage, relatedStories }}
             category={category}
